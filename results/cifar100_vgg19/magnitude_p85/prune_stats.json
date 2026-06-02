@@ -1,0 +1,15 @@
+{
+  "method": "magnitude",
+  "prune_ratio": 0.85,
+  "flops_before": 512748032,
+  "flops_after": 12880238,
+  "flops_reduction_pct": 97.49,
+  "params_before": 20081188,
+  "params_after": 573372,
+  "params_reduction_pct": 97.14,
+  "acc_before_finetune": 1.0,
+  "model": "vgg19_bn",
+  "dataset": "cifar100",
+  "acc_after_finetune": 23.77,
+  "acc_drop": 49.04
+}

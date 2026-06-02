@@ -1,0 +1,15 @@
+{
+  "method": "taylor",
+  "prune_ratio": 0.5,
+  "flops_before": 173422336,
+  "flops_after": 59510386,
+  "flops_reduction_pct": 65.68,
+  "params_before": 2236682,
+  "params_after": 705478,
+  "params_reduction_pct": 68.46,
+  "acc_before_finetune": 10.04,
+  "model": "mobilenetv2",
+  "dataset": "cifar10",
+  "acc_after_finetune": 93.18,
+  "acc_drop": 0.97
+}

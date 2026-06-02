@@ -1,0 +1,15 @@
+{
+  "method": "isomorphic",
+  "prune_ratio": 0.85,
+  "flops_before": 512748032,
+  "flops_after": 14431292,
+  "flops_reduction_pct": 97.19,
+  "params_before": 20081188,
+  "params_after": 555132,
+  "params_reduction_pct": 97.24,
+  "acc_before_finetune": 1.0,
+  "model": "vgg19_bn",
+  "dataset": "cifar100",
+  "acc_after_finetune": 23.92,
+  "acc_drop": 48.89
+}

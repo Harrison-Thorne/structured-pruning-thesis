@@ -1,0 +1,15 @@
+{
+  "method": "taylor",
+  "prune_ratio": 0.7,
+  "flops_before": 512748032,
+  "flops_after": 44035230,
+  "flops_reduction_pct": 91.41,
+  "params_before": 20081188,
+  "params_after": 1841048,
+  "params_reduction_pct": 90.83,
+  "acc_before_finetune": 1.0,
+  "model": "vgg19_bn",
+  "dataset": "cifar100",
+  "acc_after_finetune": 41.97,
+  "acc_drop": 30.84
+}

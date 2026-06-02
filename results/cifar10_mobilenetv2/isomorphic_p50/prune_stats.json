@@ -1,0 +1,15 @@
+{
+  "method": "isomorphic",
+  "prune_ratio": 0.5,
+  "flops_before": 173422336,
+  "flops_after": 46715264,
+  "flops_reduction_pct": 73.06,
+  "params_before": 2236682,
+  "params_after": 556124,
+  "params_reduction_pct": 75.14,
+  "acc_before_finetune": 10.64,
+  "model": "mobilenetv2",
+  "dataset": "cifar10",
+  "acc_after_finetune": 91.87,
+  "acc_drop": 2.28
+}

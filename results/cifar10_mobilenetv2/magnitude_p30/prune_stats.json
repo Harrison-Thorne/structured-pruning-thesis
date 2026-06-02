@@ -1,0 +1,15 @@
+{
+  "method": "magnitude",
+  "prune_ratio": 0.3,
+  "flops_before": 173422336,
+  "flops_after": 114248824,
+  "flops_reduction_pct": 34.12,
+  "params_before": 2236682,
+  "params_after": 1447918,
+  "params_reduction_pct": 35.26,
+  "acc_before_finetune": 89.51,
+  "model": "mobilenetv2",
+  "dataset": "cifar10",
+  "acc_after_finetune": 94.17,
+  "acc_drop": -0.02
+}

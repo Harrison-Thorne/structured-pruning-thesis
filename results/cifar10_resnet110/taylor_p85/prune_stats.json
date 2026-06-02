@@ -1,0 +1,15 @@
+{
+  "method": "taylor",
+  "prune_ratio": 0.85,
+  "flops_before": 257397440,
+  "flops_after": 30736172,
+  "flops_reduction_pct": 88.06,
+  "params_before": 1730714,
+  "params_after": 48302,
+  "params_reduction_pct": 97.21,
+  "acc_before_finetune": 10.0,
+  "model": "resnet110",
+  "dataset": "cifar10",
+  "acc_after_finetune": 60.86,
+  "acc_drop": 32.95
+}

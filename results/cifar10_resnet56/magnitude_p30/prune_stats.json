@@ -1,0 +1,15 @@
+{
+  "method": "magnitude",
+  "prune_ratio": 0.3,
+  "flops_before": 127931072,
+  "flops_after": 59354278,
+  "flops_reduction_pct": 53.6,
+  "params_before": 855770,
+  "params_after": 480142,
+  "params_reduction_pct": 43.89,
+  "acc_before_finetune": 11.96,
+  "model": "resnet56",
+  "dataset": "cifar10",
+  "acc_after_finetune": 90.93,
+  "acc_drop": 2.1
+}

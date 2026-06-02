@@ -1,0 +1,42 @@
+# Network Slimming 配置 — VGG-19-BN on CIFAR-100
+
+experiment_name: cifar100_vgg19_slimming
+
+# 模型
+model: vgg19_bn
+num_classes: 100
+
+# 数据集
+dataset: cifar100
+data_dir: ./data
+num_workers: 4
+
+# Baseline checkpoint
+baseline_checkpoint: ./results/cifar100_vgg19/baseline/checkpoint_best.pth
+
+# ---------- 阶段一：稀疏化训练 ----------
+sparse_epochs: 160
+sparse_lr: 0.01
+sparse_momentum: 0.9
+sparse_weight_decay: 0.0001
+sparse_lr_milestones: [80, 120]
+sparse_lr_gamma: 0.1
+sparse_lambda: 0.0001
+batch_size: 128
+seed: 2026
+
+# ---------- 阶段二：剪枝 ----------
+prune_ratio: 0.5
+min_channels: 2
+
+# ---------- 阶段三：微调 ----------
+finetune_epochs: 40
+finetune_lr: 0.001
+finetune_momentum: 0.9
+finetune_weight_decay: 0.0001
+finetune_lr_milestones: [20]
+finetune_lr_gamma: 0.1
+
+# 日志与保存
+log_interval: 10
+save_dir: ./results/cifar100_vgg19/slimming_p50

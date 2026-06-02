@@ -1,0 +1,81 @@
+{
+  "model": "mobilenetv2",
+  "dataset": "cifar10",
+  "prune_ratio": 0.85,
+  "threshold": 0.06123790144920349,
+  "flops_before": 173422336,
+  "flops_after": 53728256,
+  "flops_reduction_pct": 69.02,
+  "params_before": 2236682,
+  "params_after": 602228,
+  "params_reduction_pct": 73.07,
+  "acc_before_finetune": 10.59,
+  "channel_info": {
+    "inverted_residual_0.expand_bn": {
+      "before": 96,
+      "after": 76
+    },
+    "inverted_residual_1.expand_bn": {
+      "before": 144,
+      "after": 60
+    },
+    "inverted_residual_2.expand_bn": {
+      "before": 144,
+      "after": 83
+    },
+    "inverted_residual_3.expand_bn": {
+      "before": 192,
+      "after": 52
+    },
+    "inverted_residual_4.expand_bn": {
+      "before": 192,
+      "after": 43
+    },
+    "inverted_residual_5.expand_bn": {
+      "before": 192,
+      "after": 113
+    },
+    "inverted_residual_6.expand_bn": {
+      "before": 384,
+      "after": 50
+    },
+    "inverted_residual_7.expand_bn": {
+      "before": 384,
+      "after": 26
+    },
+    "inverted_residual_8.expand_bn": {
+      "before": 384,
+      "after": 23
+    },
+    "inverted_residual_9.expand_bn": {
+      "before": 384,
+      "after": 238
+    },
+    "inverted_residual_10.expand_bn": {
+      "before": 576,
+      "after": 44
+    },
+    "inverted_residual_11.expand_bn": {
+      "before": 576,
+      "after": 35
+    },
+    "inverted_residual_12.expand_bn": {
+      "before": 576,
+      "after": 184
+    },
+    "inverted_residual_13.expand_bn": {
+      "before": 960,
+      "after": 2
+    },
+    "inverted_residual_14.expand_bn": {
+      "before": 960,
+      "after": 2
+    },
+    "inverted_residual_15.expand_bn": {
+      "before": 960,
+      "after": 35
+    }
+  },
+  "acc_after_finetune": 91.64,
+  "acc_drop": 2.51
+}

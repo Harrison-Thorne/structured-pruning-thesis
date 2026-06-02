@@ -1,0 +1,15 @@
+{
+  "method": "isomorphic",
+  "prune_ratio": 0.3,
+  "flops_before": 300366336,
+  "flops_after": 137099966,
+  "flops_reduction_pct": 54.36,
+  "params_before": 21387272,
+  "params_after": 10791800,
+  "params_reduction_pct": 49.54,
+  "acc_before_finetune": 5.01,
+  "model": "resnet34",
+  "dataset": "tinyimagenet",
+  "acc_after_finetune": 47.21,
+  "acc_drop": 3.24
+}

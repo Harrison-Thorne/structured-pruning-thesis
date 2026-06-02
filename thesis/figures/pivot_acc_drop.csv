@@ -1,0 +1,40 @@
+dataset,model,ratio,dmc,isomorphic,magnitude,slimming,taylor
+CIFAR-10,MobileNetV2,p30,0.04,1.06,-0.02,-0.01,0.00
+CIFAR-10,MobileNetV2,p50,1.38,2.28,1.51,0.05,0.97
+CIFAR-10,MobileNetV2,p70,22.09,11.63,24.82,0.42,26.23
+CIFAR-10,MobileNetV2,p85,15.61,25.60,21.85,2.51,23.27
+CIFAR-10,ResNet-110,p30,1.53,2.32,1.43,0.22,1.14
+CIFAR-10,ResNet-110,p50,5.56,5.01,5.63,1.77,4.07
+CIFAR-10,ResNet-110,p70,19.25,17.50,19.65,9.72,26.82
+CIFAR-10,ResNet-110,p85,37.51,30.24,37.56,11.68,32.95
+CIFAR-10,ResNet-32,p30,3.64,3.53,3.86,4.14,3.00
+CIFAR-10,ResNet-32,p50,8.89,7.43,8.90,13.40,10.22
+CIFAR-10,ResNet-32,p70,24.88,23.14,24.27,21.78,24.52
+CIFAR-10,ResNet-32,p85,41.62,43.16,41.73,30.59,44.40
+CIFAR-10,ResNet-56,p30,2.32,2.55,2.10,0.22,2.51
+CIFAR-10,ResNet-56,p50,6.38,5.70,6.44,1.03,6.61
+CIFAR-10,ResNet-56,p70,19.46,21.21,20.54,3.44,26.07
+CIFAR-10,ResNet-56,p85,38.44,40.47,37.33,6.55,40.10
+CIFAR-10,VGG-16-BN,p30,0.75,1.36,0.73,0.06,0.92
+CIFAR-10,VGG-16-BN,p50,2.57,2.70,2.44,0.06,2.75
+CIFAR-10,VGG-16-BN,p70,8.75,8.20,8.98,1.99,8.23
+CIFAR-10,VGG-16-BN,p85,27.67,18.57,26.22,6.61,24.35
+CIFAR-100,VGG-19-BN,p30,2.54,3.56,2.62,-0.19,3.76
+CIFAR-100,VGG-19-BN,p50,7.78,7.81,7.75,6.59,7.84
+CIFAR-100,VGG-19-BN,p70,30.45,29.18,30.50,71.81,30.84
+CIFAR-100,VGG-19-BN,p85,50.99,48.89,49.04,71.81,50.39
+Tiny-ImageNet,ResNet-34,p30,3.16,3.24,3.16,4.40,2.54
+Tiny-ImageNet,ResNet-34,p50,5.52,5.63,5.57,6.86,5.63
+Tiny-ImageNet,ResNet-34,p70,8.99,8.66,9.21,10.70,9.44
+Tiny-ImageNet,ResNet-50,p30,0.46,0.32,0.50,0.36,0.11
+Tiny-ImageNet,ResNet-50,p50,1.76,1.45,1.76,1.79,1.78
+Tiny-ImageNet,ResNet-50,p70,4.00,3.81,3.96,4.28,3.77
+Tiny-ImageNet (Transformer),DeiT-Small,p30,0.96,,-3.84,,-5.22
+Tiny-ImageNet (Transformer),DeiT-Small,p50,0.67,,-0.82,,-3.34
+Tiny-ImageNet (Transformer),DeiT-Small,p70,1.67,,3.52,,-0.75
+Tiny-ImageNet (Transformer),Swin-Tiny,p30,2.11,,-3.64,,-4.78
+Tiny-ImageNet (Transformer),Swin-Tiny,p50,2.25,,-1.48,,-3.80
+Tiny-ImageNet (Transformer),Swin-Tiny,p70,2.78,,2.43,,-0.96
+Tiny-ImageNet (Transformer),ViT-Small,p30,1.05,,-2.70,,-4.75
+Tiny-ImageNet (Transformer),ViT-Small,p50,0.96,,0.22,,-2.52
+Tiny-ImageNet (Transformer),ViT-Small,p70,2.01,,5.62,,-0.17

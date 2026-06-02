@@ -1,0 +1,24 @@
+# Tiny-ImageNet-200  Swin-Tiny baseline（timm 预训练 → 微调）
+model: swin_tiny
+num_classes: 200
+dataset: tinyimagenet
+seed: 2026
+pretrained: true
+img_size: 224
+
+# 数据
+data_dir: ./data
+hf_cache_dir: ./data/hf_cache
+batch_size: 64
+num_workers: 4
+
+# 优化
+lr: 0.0005
+weight_decay: 0.05
+warmup_epochs: 5
+label_smoothing: 0.1
+epochs: 15
+
+# 保存
+save_dir: ./results/tinyimagenet/swin_tiny/baseline
+log_interval: 5

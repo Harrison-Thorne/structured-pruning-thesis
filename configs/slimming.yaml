@@ -1,0 +1,43 @@
+# Network Slimming 配置
+# 流程：稀疏化训练（基于 baseline checkpoint）→ 剪枝 → 微调
+
+experiment_name: slimming
+
+# 模型（与 baseline 保持一致）
+model: resnet56
+num_classes: 10
+
+# 数据集
+dataset: cifar10
+data_dir: ./data
+num_workers: 4
+
+# Baseline checkpoint 路径（稀疏化训练的起点）
+baseline_checkpoint: ./results/baseline/checkpoint_best.pth
+
+# ---------- 阶段一：稀疏化训练 ----------
+sparse_epochs: 160        # 稀疏化训练 epoch 数
+sparse_lr: 0.01           # 从较小 LR 开始（在 baseline 基础上继续训练）
+sparse_momentum: 0.9
+sparse_weight_decay: 0.0001
+sparse_lr_milestones: [80, 120]
+sparse_lr_gamma: 0.1
+sparse_lambda: 0.0001     # L1 正则系数 λ
+batch_size: 128
+seed: 2026
+
+# ---------- 阶段二：剪枝 ----------
+prune_ratio: 0.5          # 全局剪枝比例：删除 γ 最小的 50% 通道
+min_channels: 2           # 每层最少保留通道数
+
+# ---------- 阶段三：微调 ----------
+finetune_epochs: 100
+finetune_lr: 0.01             # 比稀疏化阶段高一个量级，给剪枝后模型足够的调整空间
+finetune_momentum: 0.9
+finetune_weight_decay: 0.0001
+finetune_lr_milestones: [60, 80]  # epoch 60/80 时 ×0.1
+finetune_lr_gamma: 0.1
+
+# 日志与保存
+log_interval: 10
+save_dir: ./results/slimming

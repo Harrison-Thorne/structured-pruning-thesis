@@ -1,0 +1,15 @@
+{
+  "method": "dmc",
+  "prune_ratio": 0.85,
+  "flops_before": 127931072,
+  "flops_after": 10495276,
+  "flops_reduction_pct": 91.8,
+  "params_before": 855770,
+  "params_after": 36210,
+  "params_reduction_pct": 95.77,
+  "acc_before_finetune": 10.0,
+  "model": "resnet56",
+  "dataset": "cifar10",
+  "acc_after_finetune": 54.59,
+  "acc_drop": 38.44
+}

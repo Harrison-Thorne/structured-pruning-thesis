@@ -1,0 +1,15 @@
+{
+  "method": "isomorphic",
+  "prune_ratio": 0.3,
+  "flops_before": 257397440,
+  "flops_after": 114178020,
+  "flops_reduction_pct": 55.64,
+  "params_before": 1730714,
+  "params_after": 835680,
+  "params_reduction_pct": 51.71,
+  "acc_before_finetune": 13.08,
+  "model": "resnet110",
+  "dataset": "cifar10",
+  "acc_after_finetune": 91.49,
+  "acc_drop": 2.32
+}

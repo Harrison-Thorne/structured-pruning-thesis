@@ -1,0 +1,81 @@
+{
+  "model": "vgg19_bn",
+  "dataset": "cifar100",
+  "prune_ratio": 0.7,
+  "threshold": 0.2824280560016632,
+  "flops_before": 512748032,
+  "flops_after": 157962593,
+  "flops_reduction_pct": 69.19,
+  "params_before": 20081188,
+  "params_after": 1824245,
+  "params_reduction_pct": 90.92,
+  "acc_before_finetune": 1.0,
+  "channel_info": {
+    "features.bn0": {
+      "before": 64,
+      "after": 34
+    },
+    "features.bn1": {
+      "before": 64,
+      "after": 63
+    },
+    "features.bn2": {
+      "before": 128,
+      "after": 75
+    },
+    "features.bn3": {
+      "before": 128,
+      "after": 128
+    },
+    "features.bn4": {
+      "before": 256,
+      "after": 236
+    },
+    "features.bn5": {
+      "before": 256,
+      "after": 251
+    },
+    "features.bn6": {
+      "before": 256,
+      "after": 210
+    },
+    "features.bn7": {
+      "before": 256,
+      "after": 176
+    },
+    "features.bn8": {
+      "before": 512,
+      "after": 2
+    },
+    "features.bn9": {
+      "before": 512,
+      "after": 2
+    },
+    "features.bn10": {
+      "before": 512,
+      "after": 2
+    },
+    "features.bn11": {
+      "before": 512,
+      "after": 2
+    },
+    "features.bn12": {
+      "before": 512,
+      "after": 2
+    },
+    "features.bn13": {
+      "before": 512,
+      "after": 2
+    },
+    "features.bn14": {
+      "before": 512,
+      "after": 2
+    },
+    "features.bn15": {
+      "before": 512,
+      "after": 477
+    }
+  },
+  "acc_after_finetune": 1.0,
+  "acc_drop": 71.81
+}

@@ -1,0 +1,15 @@
+{
+  "method": "magnitude",
+  "prune_ratio": 0.7,
+  "flops_before": 4240911360,
+  "flops_after": 2281325568,
+  "flops_reduction_pct": 46.21,
+  "params_before": 21647432,
+  "params_after": 11687344,
+  "params_reduction_pct": 46.01,
+  "acc_before_finetune": 0.85,
+  "model": "deit_small",
+  "dataset": "tinyimagenet",
+  "acc_after_finetune": 74.49,
+  "acc_drop": 3.52
+}

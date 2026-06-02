@@ -1,0 +1,453 @@
+{
+  "model": "resnet110",
+  "dataset": "cifar10",
+  "prune_ratio": 0.3,
+  "threshold": 0.063601054251194,
+  "flops_before": 257397440,
+  "flops_after": 210887872,
+  "flops_reduction_pct": 18.07,
+  "params_before": 1730714,
+  "params_after": 1294132,
+  "params_reduction_pct": 25.23,
+  "acc_before_finetune": 9.08,
+  "channel_info": {
+    "conv1": {
+      "before": 16,
+      "after": 11
+    },
+    "layer1.0.bn1": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.0.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.1.bn1": {
+      "before": 16,
+      "after": 12
+    },
+    "layer1.1.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.2.bn1": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.2.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.3.bn1": {
+      "before": 16,
+      "after": 9
+    },
+    "layer1.3.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.4.bn1": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.4.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.5.bn1": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.5.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.6.bn1": {
+      "before": 16,
+      "after": 14
+    },
+    "layer1.6.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.7.bn1": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.7.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.8.bn1": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.8.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.9.bn1": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.9.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.10.bn1": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.10.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.11.bn1": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.11.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.12.bn1": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.12.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.13.bn1": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.13.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.14.bn1": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.14.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.15.bn1": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.15.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.16.bn1": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.16.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.17.bn1": {
+      "before": 16,
+      "after": 16
+    },
+    "layer1.17.bn2": {
+      "before": 16,
+      "after": 16
+    },
+    "layer2.0.bn1": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.0.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.1.bn1": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.1.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.2.bn1": {
+      "before": 32,
+      "after": 31
+    },
+    "layer2.2.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.3.bn1": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.3.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.4.bn1": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.4.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.5.bn1": {
+      "before": 32,
+      "after": 30
+    },
+    "layer2.5.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.6.bn1": {
+      "before": 32,
+      "after": 30
+    },
+    "layer2.6.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.7.bn1": {
+      "before": 32,
+      "after": 31
+    },
+    "layer2.7.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.8.bn1": {
+      "before": 32,
+      "after": 26
+    },
+    "layer2.8.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.9.bn1": {
+      "before": 32,
+      "after": 25
+    },
+    "layer2.9.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.10.bn1": {
+      "before": 32,
+      "after": 23
+    },
+    "layer2.10.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.11.bn1": {
+      "before": 32,
+      "after": 22
+    },
+    "layer2.11.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.12.bn1": {
+      "before": 32,
+      "after": 26
+    },
+    "layer2.12.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.13.bn1": {
+      "before": 32,
+      "after": 13
+    },
+    "layer2.13.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.14.bn1": {
+      "before": 32,
+      "after": 30
+    },
+    "layer2.14.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.15.bn1": {
+      "before": 32,
+      "after": 15
+    },
+    "layer2.15.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.16.bn1": {
+      "before": 32,
+      "after": 25
+    },
+    "layer2.16.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.17.bn1": {
+      "before": 32,
+      "after": 22
+    },
+    "layer2.17.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer3.0.bn1": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.0.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.1.bn1": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.1.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.2.bn1": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.2.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.3.bn1": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.3.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.4.bn1": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.4.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.5.bn1": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.5.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.6.bn1": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.6.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.7.bn1": {
+      "before": 64,
+      "after": 62
+    },
+    "layer3.7.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.8.bn1": {
+      "before": 64,
+      "after": 59
+    },
+    "layer3.8.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.9.bn1": {
+      "before": 64,
+      "after": 58
+    },
+    "layer3.9.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.10.bn1": {
+      "before": 64,
+      "after": 60
+    },
+    "layer3.10.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.11.bn1": {
+      "before": 64,
+      "after": 40
+    },
+    "layer3.11.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.12.bn1": {
+      "before": 64,
+      "after": 40
+    },
+    "layer3.12.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.13.bn1": {
+      "before": 64,
+      "after": 21
+    },
+    "layer3.13.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.14.bn1": {
+      "before": 64,
+      "after": 6
+    },
+    "layer3.14.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.15.bn1": {
+      "before": 64,
+      "after": 6
+    },
+    "layer3.15.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.16.bn1": {
+      "before": 64,
+      "after": 9
+    },
+    "layer3.16.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.17.bn1": {
+      "before": 64,
+      "after": 21
+    },
+    "layer3.17.bn2": {
+      "before": 64,
+      "after": 64
+    }
+  },
+  "acc_after_finetune": 93.59,
+  "acc_drop": 0.22
+}

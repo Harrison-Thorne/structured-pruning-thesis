@@ -1,0 +1,453 @@
+{
+  "model": "resnet110",
+  "dataset": "cifar10",
+  "prune_ratio": 0.85,
+  "threshold": 0.16944240033626556,
+  "flops_before": 257397440,
+  "flops_after": 45825234,
+  "flops_reduction_pct": 82.2,
+  "params_before": 1730714,
+  "params_after": 187434,
+  "params_reduction_pct": 89.17,
+  "acc_before_finetune": 10.0,
+  "channel_info": {
+    "conv1": {
+      "before": 16,
+      "after": 11
+    },
+    "layer1.0.bn1": {
+      "before": 16,
+      "after": 5
+    },
+    "layer1.0.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.1.bn1": {
+      "before": 16,
+      "after": 2
+    },
+    "layer1.1.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.2.bn1": {
+      "before": 16,
+      "after": 2
+    },
+    "layer1.2.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.3.bn1": {
+      "before": 16,
+      "after": 2
+    },
+    "layer1.3.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.4.bn1": {
+      "before": 16,
+      "after": 2
+    },
+    "layer1.4.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.5.bn1": {
+      "before": 16,
+      "after": 2
+    },
+    "layer1.5.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.6.bn1": {
+      "before": 16,
+      "after": 8
+    },
+    "layer1.6.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.7.bn1": {
+      "before": 16,
+      "after": 5
+    },
+    "layer1.7.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.8.bn1": {
+      "before": 16,
+      "after": 5
+    },
+    "layer1.8.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.9.bn1": {
+      "before": 16,
+      "after": 3
+    },
+    "layer1.9.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.10.bn1": {
+      "before": 16,
+      "after": 7
+    },
+    "layer1.10.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.11.bn1": {
+      "before": 16,
+      "after": 3
+    },
+    "layer1.11.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.12.bn1": {
+      "before": 16,
+      "after": 8
+    },
+    "layer1.12.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.13.bn1": {
+      "before": 16,
+      "after": 6
+    },
+    "layer1.13.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.14.bn1": {
+      "before": 16,
+      "after": 6
+    },
+    "layer1.14.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.15.bn1": {
+      "before": 16,
+      "after": 9
+    },
+    "layer1.15.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.16.bn1": {
+      "before": 16,
+      "after": 11
+    },
+    "layer1.16.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.17.bn1": {
+      "before": 16,
+      "after": 13
+    },
+    "layer1.17.bn2": {
+      "before": 16,
+      "after": 13
+    },
+    "layer2.0.bn1": {
+      "before": 32,
+      "after": 30
+    },
+    "layer2.0.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.1.bn1": {
+      "before": 32,
+      "after": 12
+    },
+    "layer2.1.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.2.bn1": {
+      "before": 32,
+      "after": 24
+    },
+    "layer2.2.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.3.bn1": {
+      "before": 32,
+      "after": 13
+    },
+    "layer2.3.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.4.bn1": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.4.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.5.bn1": {
+      "before": 32,
+      "after": 5
+    },
+    "layer2.5.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.6.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.6.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.7.bn1": {
+      "before": 32,
+      "after": 3
+    },
+    "layer2.7.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.8.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.8.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.9.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.9.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.10.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.10.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.11.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.11.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.12.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.12.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.13.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.13.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.14.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.14.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.15.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.15.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.16.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.16.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer2.17.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.17.bn2": {
+      "before": 32,
+      "after": 19
+    },
+    "layer3.0.bn1": {
+      "before": 64,
+      "after": 56
+    },
+    "layer3.0.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.1.bn1": {
+      "before": 64,
+      "after": 26
+    },
+    "layer3.1.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.2.bn1": {
+      "before": 64,
+      "after": 6
+    },
+    "layer3.2.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.3.bn1": {
+      "before": 64,
+      "after": 4
+    },
+    "layer3.3.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.4.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.4.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.5.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.5.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.6.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.6.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.7.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.7.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.8.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.8.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.9.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.9.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.10.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.10.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.11.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.11.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.12.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.12.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.13.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.13.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.14.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.14.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.15.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.15.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.16.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.16.bn2": {
+      "before": 64,
+      "after": 54
+    },
+    "layer3.17.bn1": {
+      "before": 64,
+      "after": 2
+    },
+    "layer3.17.bn2": {
+      "before": 64,
+      "after": 54
+    }
+  },
+  "acc_after_finetune": 82.13,
+  "acc_drop": 11.68
+}

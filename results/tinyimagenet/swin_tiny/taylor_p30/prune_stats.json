@@ -1,0 +1,15 @@
+{
+  "method": "taylor",
+  "prune_ratio": 0.3,
+  "flops_before": 4371237408,
+  "flops_after": 3631241760,
+  "flops_reduction_pct": 16.93,
+  "params_before": 27649832,
+  "params_after": 21523536,
+  "params_reduction_pct": 22.16,
+  "acc_before_finetune": 71.88,
+  "model": "swin_tiny",
+  "dataset": "tinyimagenet",
+  "acc_after_finetune": 83.31,
+  "acc_drop": -4.78
+}

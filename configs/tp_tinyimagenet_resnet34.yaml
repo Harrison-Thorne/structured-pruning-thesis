@@ -1,0 +1,32 @@
+# Tiny-ImageNet-200 ResNet-34 torch-pruning config
+model: resnet34
+num_classes: 200
+dataset: tinyimagenet
+seed: 2026
+
+# 数据
+data_dir: ./data
+hf_cache_dir: ./data/hf_cache
+batch_size: 128
+num_workers: 4
+
+# baseline checkpoint（训练完成后填写）
+baseline_checkpoint: ./results/tinyimagenet/resnet34/baseline/checkpoint_best.pth
+
+# 剪枝参数
+prune_ratio: 0.5
+min_channels: 2
+
+# 微调超参
+finetune_epochs: 60
+finetune_lr: 0.001
+finetune_momentum: 0.9
+finetune_weight_decay: 0.0001
+finetune_lr_milestones: [30, 50]
+finetune_lr_gamma: 0.1
+
+# 保存目录（子目录由 method + ratio 自动生成）
+base_save_dir: ./results/tinyimagenet/resnet34
+
+# 日志
+log_interval: 10

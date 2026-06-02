@@ -1,0 +1,15 @@
+{
+  "method": "dmc",
+  "prune_ratio": 0.85,
+  "flops_before": 173422336,
+  "flops_after": 12944818,
+  "flops_reduction_pct": 92.54,
+  "params_before": 2236682,
+  "params_after": 132840,
+  "params_reduction_pct": 94.06,
+  "acc_before_finetune": 10.0,
+  "model": "mobilenetv2",
+  "dataset": "cifar10",
+  "acc_after_finetune": 78.54,
+  "acc_drop": 15.61
+}

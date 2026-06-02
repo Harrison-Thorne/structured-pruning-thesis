@@ -1,0 +1,15 @@
+{
+  "method": "slimming",
+  "prune_ratio": 0.7,
+  "flops_before": 300366336,
+  "flops_after": 36748522,
+  "flops_reduction_pct": 87.77,
+  "params_before": 21387272,
+  "params_after": 1544370,
+  "params_reduction_pct": 92.78,
+  "acc_before_finetune": 0.74,
+  "model": "resnet34",
+  "dataset": "tinyimagenet",
+  "acc_after_finetune": 39.75,
+  "acc_drop": 10.7
+}

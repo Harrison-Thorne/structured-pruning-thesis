@@ -1,0 +1,235 @@
+{
+  "prune_ratio": 0.7,
+  "threshold": 0.19648709893226624,
+  "flops_before": 127931072,
+  "flops_after": 41379189,
+  "flops_reduction_pct": 67.66,
+  "params_before": 855770,
+  "params_after": 246520,
+  "params_reduction_pct": 71.19,
+  "acc_before_finetune": 10.0,
+  "channel_info": {
+    "conv1": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.0.bn1": {
+      "before": 16,
+      "after": 3
+    },
+    "layer1.0.bn2": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.1.bn1": {
+      "before": 16,
+      "after": 3
+    },
+    "layer1.1.bn2": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.2.bn1": {
+      "before": 16,
+      "after": 9
+    },
+    "layer1.2.bn2": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.3.bn1": {
+      "before": 16,
+      "after": 5
+    },
+    "layer1.3.bn2": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.4.bn1": {
+      "before": 16,
+      "after": 9
+    },
+    "layer1.4.bn2": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.5.bn1": {
+      "before": 16,
+      "after": 5
+    },
+    "layer1.5.bn2": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.6.bn1": {
+      "before": 16,
+      "after": 9
+    },
+    "layer1.6.bn2": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.7.bn1": {
+      "before": 16,
+      "after": 12
+    },
+    "layer1.7.bn2": {
+      "before": 16,
+      "after": 15
+    },
+    "layer1.8.bn1": {
+      "before": 16,
+      "after": 14
+    },
+    "layer1.8.bn2": {
+      "before": 16,
+      "after": 15
+    },
+    "layer2.0.bn1": {
+      "before": 32,
+      "after": 30
+    },
+    "layer2.0.bn2": {
+      "before": 32,
+      "after": 32
+    },
+    "layer2.1.bn1": {
+      "before": 32,
+      "after": 17
+    },
+    "layer2.1.bn2": {
+      "before": 32,
+      "after": 11
+    },
+    "layer2.2.bn1": {
+      "before": 32,
+      "after": 13
+    },
+    "layer2.2.bn2": {
+      "before": 32,
+      "after": 11
+    },
+    "layer2.3.bn1": {
+      "before": 32,
+      "after": 11
+    },
+    "layer2.3.bn2": {
+      "before": 32,
+      "after": 11
+    },
+    "layer2.4.bn1": {
+      "before": 32,
+      "after": 14
+    },
+    "layer2.4.bn2": {
+      "before": 32,
+      "after": 11
+    },
+    "layer2.5.bn1": {
+      "before": 32,
+      "after": 8
+    },
+    "layer2.5.bn2": {
+      "before": 32,
+      "after": 11
+    },
+    "layer2.6.bn1": {
+      "before": 32,
+      "after": 5
+    },
+    "layer2.6.bn2": {
+      "before": 32,
+      "after": 11
+    },
+    "layer2.7.bn1": {
+      "before": 32,
+      "after": 7
+    },
+    "layer2.7.bn2": {
+      "before": 32,
+      "after": 11
+    },
+    "layer2.8.bn1": {
+      "before": 32,
+      "after": 2
+    },
+    "layer2.8.bn2": {
+      "before": 32,
+      "after": 11
+    },
+    "layer3.0.bn1": {
+      "before": 64,
+      "after": 62
+    },
+    "layer3.0.bn2": {
+      "before": 64,
+      "after": 64
+    },
+    "layer3.1.bn1": {
+      "before": 64,
+      "after": 42
+    },
+    "layer3.1.bn2": {
+      "before": 64,
+      "after": 63
+    },
+    "layer3.2.bn1": {
+      "before": 64,
+      "after": 22
+    },
+    "layer3.2.bn2": {
+      "before": 64,
+      "after": 63
+    },
+    "layer3.3.bn1": {
+      "before": 64,
+      "after": 17
+    },
+    "layer3.3.bn2": {
+      "before": 64,
+      "after": 63
+    },
+    "layer3.4.bn1": {
+      "before": 64,
+      "after": 3
+    },
+    "layer3.4.bn2": {
+      "before": 64,
+      "after": 63
+    },
+    "layer3.5.bn1": {
+      "before": 64,
+      "after": 4
+    },
+    "layer3.5.bn2": {
+      "before": 64,
+      "after": 63
+    },
+    "layer3.6.bn1": {
+      "before": 64,
+      "after": 5
+    },
+    "layer3.6.bn2": {
+      "before": 64,
+      "after": 63
+    },
+    "layer3.7.bn1": {
+      "before": 64,
+      "after": 5
+    },
+    "layer3.7.bn2": {
+      "before": 64,
+      "after": 63
+    },
+    "layer3.8.bn1": {
+      "before": 64,
+      "after": 30
+    },
+    "layer3.8.bn2": {
+      "before": 64,
+      "after": 63
+    }
+  },
+  "acc_after_finetune": 89.59,
+  "acc_drop": 3.44
+}
